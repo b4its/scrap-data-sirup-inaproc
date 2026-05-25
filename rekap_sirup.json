@@ -1,0 +1,1064 @@
+[
+    {
+        "no": "1",
+        "nama_paket": "Pengadaan Perpanjangan Masa Garansi (Extended Warranty) Perangkat IBM Infrastruktur TIK Direktorat Jenderal Perbendaharaan Tahun Anggaran 2026",
+        "pagu_rp": "19.450.647.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62036957",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "2",
+        "nama_paket": "Pengadaan Perpanjangan Masa Garansi (Extended Warranty) Perangkat Lenovo Infrastruktur TIK Direktorat Jenderal Perbendaharaan Tahun Anggaran 2026",
+        "pagu_rp": "10.837.424.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62036958",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "3",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Oracle SOA Aplikasi SPAN Tahun Anggaran 2026",
+        "pagu_rp": "27.853.100.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040363",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "4",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database MySQL Aplikasi GPP Tahun Anggaran 2026",
+        "pagu_rp": "448.950.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040364",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "5",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Perangkat Lunak RedHat Openshift Platform Tahun Anggaran 2026",
+        "pagu_rp": "72.666.769.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040365",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "11",
+        "nama_paket": "Pengadaan Perpanjangan Masa Garansi (Extended Warranty) dan Pemeliharan Server Infrastruktur Direktorat Jenderal Perbendaharaan dengan Merk Hitachi Tahun Anggaran 2026",
+        "pagu_rp": "21.958.020.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040372",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "12",
+        "nama_paket": "Pengadaan Perpanjangan Masa Garansi (Extended Warranty) dan Pemeliharan Server Infrastruktur Direktorat Jenderal Perbendaharaan dengan Merk HPE Tahun Anggaran 2026",
+        "pagu_rp": "1.282.935.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040373",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "13",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database Oracle Aplikasi SIKP Tahun Anggaran 2026",
+        "pagu_rp": "22.145.241.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040377",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "14",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database Oracle Aplikasi OLAP SAKTI, DIGIT SuperApps dan Treasury Big Data Tahun Anggaran 2026",
+        "pagu_rp": "15.136.828.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "62040378",
+        "waktu_pemilihan": "December 2025"
+    },
+    {
+        "no": "21",
+        "nama_paket": "Pemeliharaan gedung dan bangunan",
+        "pagu_rp": "600.608.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "63840108",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "22",
+        "nama_paket": "Pemeliharaan gedung dan bangunan",
+        "pagu_rp": "1.532.635.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "63840109",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "23",
+        "nama_paket": "Belanja Keperluan Perkantoran",
+        "pagu_rp": "16.869.876.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64207201",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "24",
+        "nama_paket": "Biaya pengiriman surat/dokumen/buku/peralatan/mesin",
+        "pagu_rp": "353.400.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64207202",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "25",
+        "nama_paket": "Pemeliharaan Peralatan dan Mesin",
+        "pagu_rp": "2.305.295.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64207203",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "26",
+        "nama_paket": "Belanja Barang Operasional Lainnya (Keperluan Sehari-Hari Perkantoran)",
+        "pagu_rp": "2.962.920.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64317811",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "27",
+        "nama_paket": "Pemeliharaan Annual Technical Support (ATS)",
+        "pagu_rp": "1.041.546.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64317812",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "31",
+        "nama_paket": "Pengadaan Genset pada Kantor Wilayah Direktorat Jenderal Perbendaharaan Provinsi Kalimantan Utara",
+        "pagu_rp": "1.637.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64996141",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "32",
+        "nama_paket": "Pengadaan Genset pada KPPN Makassar I",
+        "pagu_rp": "1.052.563.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64996146",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "33",
+        "nama_paket": "Pengadaan Genset pada Kantor Pelayanan Perbendaharaan Negara Kolaka",
+        "pagu_rp": "839.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64996147",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "34",
+        "nama_paket": "Pengadaan AVR pada Kantor Pelayanan Perbendaharaan Negara Takengon",
+        "pagu_rp": "349.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64996151",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "35",
+        "nama_paket": "Pengadaan AVR pada Kantor Pelayanan Perbendaharaan Negara Banjarmasin",
+        "pagu_rp": "349.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "64996152",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "36",
+        "nama_paket": "Penataan dan Pembenahan Arsip Lingkup Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "553.120.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65042098",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "41",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database Oracle Multitenant SAKTI Microservices Tahun Anggaran 2026",
+        "pagu_rp": "9.856.700.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65277383",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "42",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database Oracle Aplikasi OLAP SAKTI, DIGIT SuperApps dan Treasury Big Data Tambahan Tahun Anggaran 2026",
+        "pagu_rp": "13.863.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65277384",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "43",
+        "nama_paket": "Jasa Reviu dan Estimator RAB Pekerjaan Konstruksi Kantor Pusat Direktorat Jenderal Perbendaharaan (Semester I)",
+        "pagu_rp": "99.733.500",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65415972",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "44",
+        "nama_paket": "Jasa Reviu dan Estimator RAB Pekerjaan Konstruksi Kantor Pusat Direktorat Jenderal Perbendaharaan (Semester II)",
+        "pagu_rp": "99.733.500",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65415973",
+        "waktu_pemilihan": "June 2026"
+    },
+    {
+        "no": "51",
+        "nama_paket": "Pengadaan AVR pada Kantor Wilayah Direktorat Jenderal Perbendaharaan Provinsi Kalimantan Utara",
+        "pagu_rp": "995.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65767693",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "52",
+        "nama_paket": "Pengadaan Genset pada Kantor Pelayanan Perbendaharaan Negara Luwuk",
+        "pagu_rp": "1.342.270.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65767709",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "53",
+        "nama_paket": "Pengadaan Genset pada Kantor Pelayanan Perbendaharaan Negara Takengon",
+        "pagu_rp": "705.880.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65767710",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "54",
+        "nama_paket": "Pengadaan Genset pada Kantor Pelayanan Perbendaharaan Negara Ende",
+        "pagu_rp": "1.342.270.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65767711",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "55",
+        "nama_paket": "Pengadaan Perpanjangan (Renewal) Annual Technical Support (ATS) Lisensi Perangkat Lunak Database Oracle Linux Premier Plus Support SPAN Tahun Anggaran 2026",
+        "pagu_rp": "879.300.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "65885087",
+        "waktu_pemilihan": "February 2026"
+    },
+    {
+        "no": "61",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Pondok Gede Jl. A No. 7",
+        "pagu_rp": "380.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016667",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "62",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Pondok Gede Jl. B No. 7",
+        "pagu_rp": "306.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016668",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "63",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Jl. Malabar I No. 31",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016669",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "64",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Jl. Ciremai II No. 2",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016670",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "65",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Jl. Ciremai IV No. 18",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016671",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "66",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Jl. Karyawan I No. 6",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016672",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "67",
+        "nama_paket": "Konstruksi Fisik Renovasi Rumah Dinas Jl. Karyawan I No. 19",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66016673",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "71",
+        "nama_paket": "Pengadaan Peralatan Fasilitas Perkantoran Kantor Pusat DJPb berupa Recorder",
+        "pagu_rp": "12.500.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66186750",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "72",
+        "nama_paket": "Pengadaan Jasa Sertifikasi Implementasi ISO 37001 tentang Sistem Manajemen Anti Penyuapan",
+        "pagu_rp": "36.320.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66187047",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "73",
+        "nama_paket": "Konsultan Perencanaan Renovasi Rumah Dinas Jl. Karyawan",
+        "pagu_rp": "90.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237116",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "74",
+        "nama_paket": "Konsultan Perencanaan Renovasi Rumah Dinas Pondok Gede",
+        "pagu_rp": "80.500.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237117",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "75",
+        "nama_paket": "Konsultan Pengawasan Renovasi Rumah Dinas Pondok Gede",
+        "pagu_rp": "78.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237118",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "76",
+        "nama_paket": "Konsultan Perencanaan Renovasi Rumah Dinas Cempaka Baru Jl. Siaga I No. 5",
+        "pagu_rp": "64.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237119",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "77",
+        "nama_paket": "Konsultan Pengawasan Renovasi Rumah Dinas Cempaka Baru Jl. Siaga I No. 5",
+        "pagu_rp": "40.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237120",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "78",
+        "nama_paket": "Seragam Kantor Pusat DJPb",
+        "pagu_rp": "2.249.368.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237145",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "79",
+        "nama_paket": "Seragam Satpam Kantor Pusat DJPb",
+        "pagu_rp": "98.270.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237146",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "80",
+        "nama_paket": "Seragam Pengemudi, Pramubhaksi, Petugas Kebersihan Kantor Pusat DJPb",
+        "pagu_rp": "230.256.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237147",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "81",
+        "nama_paket": "Pencetakan buku agenda kerja",
+        "pagu_rp": "77.185.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237148",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "82",
+        "nama_paket": "Biaya Penyelenggaraan Kegiatan Rapat Rangkaian Rakernas",
+        "pagu_rp": "168.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237216",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "83",
+        "nama_paket": "Paket Belanja Jasa Lainnya Direktorat SITP",
+        "pagu_rp": "100.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237424",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "84",
+        "nama_paket": "Pengadaan Belanja Bahan Direktorat PKN",
+        "pagu_rp": "182.854.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237425",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "85",
+        "nama_paket": "Pengadaan Belanja Perjalanan Dinas Direktorat SITP",
+        "pagu_rp": "573.653.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237426",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "86",
+        "nama_paket": "Pengadaan Belanja Perjalanan Dinas Direktorat PKN",
+        "pagu_rp": "558.301.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237427",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "87",
+        "nama_paket": "Pengadaan Belanja Langganan daya dan jasa Direktorat PKN",
+        "pagu_rp": "120.000.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66237428",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "88",
+        "nama_paket": "Pengadaan Akomodasi dan transportasi untuk Kegiatan Pengelolaan Penyaluran DAK Fisik dan Dana Desa",
+        "pagu_rp": "477.524.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261049",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "89",
+        "nama_paket": "Pengadaan Akomodasi dan transportasi untuk Kegiatan Pengelolaan Penyaluran DAK Fisik dan Dana Desa (Dinas Biasa)",
+        "pagu_rp": "9.004.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261050",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "90",
+        "nama_paket": "Pengadaan Akomodasi dan Transportasi Pembahasan PMK Mengenai Pembayaran atas Beban APBN",
+        "pagu_rp": "151.446.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261051",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "91",
+        "nama_paket": "Pengadaan Akomodasi dan Transportasi untuk Kegiatan Dukungan Keprotokoleran Perjadin Direktur PA (Dinas Biasa)",
+        "pagu_rp": "15.190.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261052",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "92",
+        "nama_paket": "Pengadaan Akomodasi dan Transportasi untuk Kegiatan Dukungan Keprotokoleran Perjadin Direktur PA (Dalam Kota)",
+        "pagu_rp": "1.218.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261053",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "93",
+        "nama_paket": "Pengadaan Akomodasi dan Transportasi untuk Pembuatan Modul Penilaian Kinerja PA pada OMSPAN",
+        "pagu_rp": "34.220.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261054",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "94",
+        "nama_paket": "Pengadaan Akomodasi dan Transportasi untuk Pembuatan Modul Pelaporan Data Capaian Output pada Sakti",
+        "pagu_rp": "34.220.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261055",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "95",
+        "nama_paket": "Pengadaan Belanja Perjalanan Dinas Direktorat APK",
+        "pagu_rp": "566.831.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261130",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "96",
+        "nama_paket": "Belanja Jasa Lainnya (Penerjemah)",
+        "pagu_rp": "79.396.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261131",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "97",
+        "nama_paket": "Konsultan Perencanaan Renovasi Rumah Dinas Jl. Malabar I No. 31",
+        "pagu_rp": "74.998.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66261187",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "98",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal",
+        "pagu_rp": "47.889.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269465",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "99",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal",
+        "pagu_rp": "527.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269466",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "100",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal dalam rangka Pembentukan Clean Governance dan Zona Integritas",
+        "pagu_rp": "75.514.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269467",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "101",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal dalam rangka Implementasi ISO 37001 tentang Sistem Manajemen Anti Penyuapan",
+        "pagu_rp": "38.009.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269468",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "102",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal dalam rangka Monev Implementasi Integrity Framework",
+        "pagu_rp": "19.551.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269469",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "103",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal dalam rangka Penerapan Manajemen Risiko",
+        "pagu_rp": "34.734.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269470",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "104",
+        "nama_paket": "Pengadaan Jasa Akomodasi dan Transportasi Perjalanan Dinas Bagian Kepatuhan Internal dalam rangka Rekomendasi Kepatuhan Internal dan penyempurnaan aplikasi incrima",
+        "pagu_rp": "321.972.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269471",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "105",
+        "nama_paket": "Pengadaan Plakat Penghargaan Penyaluran DAK Fisik, Dana Bos, dan Dana Desa",
+        "pagu_rp": "18.805.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269539",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "106",
+        "nama_paket": "Pengadaan/Belanja Bahan untuk Kegiatan Spending Review dit PA",
+        "pagu_rp": "11.793.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269540",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "107",
+        "nama_paket": "Pengadaan / Belanja Bahan untuk Kajian Fiskal Regional",
+        "pagu_rp": "8.354.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66269541",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "108",
+        "nama_paket": "Pengadaan Belanja Perjalanan Dinas Direktorat Sistem Perbendaharaan",
+        "pagu_rp": "847.750.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66290221",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "109",
+        "nama_paket": "Percetakan LKPP",
+        "pagu_rp": "68.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66290230",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "110",
+        "nama_paket": "Belanja Bahan Penyelenggaraan Kegiatan Edukasi Publik",
+        "pagu_rp": "231.450.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66290235",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "111",
+        "nama_paket": "Belanja Jasa Lainnya Penyelenggaraan Kegiatan Edukasi Publik",
+        "pagu_rp": "636.048.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66290236",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "112",
+        "nama_paket": "Percetakan Laporan Keuangan Pemerintah, ATK, dan Bahan Habis Pakai Direktorat APK",
+        "pagu_rp": "116.373.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66290237",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "113",
+        "nama_paket": "Pengadaan Jasa IO Lomba Implementasi PUG",
+        "pagu_rp": "131.818.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66322823",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "114",
+        "nama_paket": "Pengadaan alat listrik, keset karpet, underlayer dan barang habis pakai",
+        "pagu_rp": "566.856.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66414039",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "115",
+        "nama_paket": "Belanja Bahan Kegiatan Board of Directors (BoD) Rencana Strategis DJPb",
+        "pagu_rp": "200.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66414040",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "116",
+        "nama_paket": "Belanja Perjalanan Dinas Kegiatan Board of Directors (BoD) Rencana Strategis DJPb",
+        "pagu_rp": "334.836.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66414041",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "117",
+        "nama_paket": "Pengadaan Konsumsi Sosialisasi, workshop, dan ToT Standar Akuntansi Pemerintah",
+        "pagu_rp": "20.454.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447436",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "118",
+        "nama_paket": "Pengadaan konsumsi berupa Snack dan makan",
+        "pagu_rp": "55.113.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447437",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "119",
+        "nama_paket": "Pengadaan Konsumsi berupa Snack dan Makan",
+        "pagu_rp": "20.412.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447438",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "120",
+        "nama_paket": "Pengadaan Konsumsi kegiatan Refresmen Operasional Aplikasi BIOS PK BLU",
+        "pagu_rp": "15.309.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447439",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "121",
+        "nama_paket": "Pengadaan Konsumsi berupa Kudapan Rapat kegiatan Monev Perbendaharaan, Kekayaan Negara, dan Risiko",
+        "pagu_rp": "19.656.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447629",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "122",
+        "nama_paket": "Pengadaan Konsumsi berupa Makan dan Kudapan kegiatan Monev Pengelolaan Kas Negara",
+        "pagu_rp": "27.561.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447630",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "123",
+        "nama_paket": "Pengadaan Konsumsi berupa Makan dan Kudapan kegiatan Monev Kajian Fiskal Regional Daerah",
+        "pagu_rp": "74.549.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447631",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "124",
+        "nama_paket": "Pengadaan Konsumsi berupa Snack dan Makan",
+        "pagu_rp": "26.488.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447632",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "125",
+        "nama_paket": "Pengadaan Konsumsi kegiatan Komunikasi dan Edukasi LKKL dan LKBUN",
+        "pagu_rp": "30.540.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447633",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "126",
+        "nama_paket": "Pengadaan Konsumsi berupa makan kegiatan Monev Perbendaharaan, Kekayaan Negara, dan Risiko",
+        "pagu_rp": "19.656.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66447634",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "127",
+        "nama_paket": "Pengadaan Jasa Lainnya Perjalanan Dinas pada Direktorat SMI",
+        "pagu_rp": "1.266.918.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66479188",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "128",
+        "nama_paket": "Pengadaan Jasa Lainnya berupa Perjalanan Dinas pada Bagian Keuangan",
+        "pagu_rp": "19.203.655.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66479393",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "129",
+        "nama_paket": "Pengadaan Jasa Lainnya berupa Perjalanan Dinas pada Bagian SDM",
+        "pagu_rp": "14.207.138.000",
+        "metode_pemilihan_penyedia": "Dikecualikan",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66479501",
+        "waktu_pemilihan": "January 2026"
+    },
+    {
+        "no": "130",
+        "nama_paket": "Pengadaan Videotron di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "378.954.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591984",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "131",
+        "nama_paket": "Pengadaan meja lipat ruang rapat di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "49.500.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591985",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "132",
+        "nama_paket": "Pengadaan kursi ruang rapat di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "34.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591986",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "133",
+        "nama_paket": "Pengadaan lemari arsip ijazah di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "18.814.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591987",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "134",
+        "nama_paket": "Pengadaan lemari arsip sertifikat di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "6.271.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591988",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "135",
+        "nama_paket": "Pengadaan peralatan podcast di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "61.181.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591989",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "136",
+        "nama_paket": "Pengadaan Mistyfan di lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "25.299.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591990",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "137",
+        "nama_paket": "Pengadaan Handy Talkie di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "2.452.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591991",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "138",
+        "nama_paket": "Pengadaan Air Purifier di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "21.253.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591992",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "139",
+        "nama_paket": "Pengadaan Printer di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "40.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591993",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "140",
+        "nama_paket": "Pengadaan TV 85 Inch di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "99.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591994",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "141",
+        "nama_paket": "Pengadaan TV 55 Inch di Lingkungan Kantor Pusat Direktorat Jenderal Perbendaharaan",
+        "pagu_rp": "44.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66591995",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "142",
+        "nama_paket": "Pengadaan Genset pada KPPN Kuala Tungkal",
+        "pagu_rp": "437.999.050",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66630422",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "143",
+        "nama_paket": "Pengadaan Genset pada Kantor Wilayah Direktorat Jenderal Perbendaharaan Provinsi Gorontalo",
+        "pagu_rp": "610.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66630423",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "144",
+        "nama_paket": "Pengadaan Genset pada KPPN Tual",
+        "pagu_rp": "582.000.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66630424",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "145",
+        "nama_paket": "Konsultan Pengawasan Renovasi Rumah Dinas Jl. Karyawan I No. 6",
+        "pagu_rp": "42.492.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66891340",
+        "waktu_pemilihan": "March 2026"
+    },
+    {
+        "no": "146",
+        "nama_paket": "Pengadaan Penggantian Suku Cadang (Spare Part) Perangkat Server Lenovo Dalam Rangka Optimalisasi Server Staging DJPb Tahun Anggaran 2026",
+        "pagu_rp": "812.166.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66912502",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "147",
+        "nama_paket": "Jasa Pemeliharaan/Annual Technical Support (ATS)",
+        "pagu_rp": "100.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66967468",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "148",
+        "nama_paket": "Renovasi Rumah Dinas Jalan Malabar III Nomor 11",
+        "pagu_rp": "400.000.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "66979194",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "149",
+        "nama_paket": "Pengadaan Perpanjangan Lisensi Collaboration Tools Clickup Business Plan Seats Kebutuhan Pengembangan dan Dukungan Operasional Aplikasi SAKTI Tahun Anggaran 2026",
+        "pagu_rp": "184.594.000",
+        "metode_pemilihan_penyedia": "E-Purchasing",
+        "sumber_dana": "APBN,",
+        "kode_rup": "67101485",
+        "waktu_pemilihan": "April 2026"
+    },
+    {
+        "no": "150",
+        "nama_paket": "Pemeliharaan Gedung dan Bangunan Jusuf Anwar",
+        "pagu_rp": "819.445.000",
+        "metode_pemilihan_penyedia": "Pengadaan Langsung",
+        "sumber_dana": "APBN,",
+        "kode_rup": "67165996",
+        "waktu_pemilihan": "May 2026"
+    }
+]
